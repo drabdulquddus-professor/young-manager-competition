@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80" role="img" aria-label="P One (Priority One) logo">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="100%" stop-color="#123e7b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f3d46a"/>
+      <stop offset="100%" stop-color="#e6bf2f"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="236" height="76" rx="16" fill="url(#bg)" stroke="#1f6feb" stroke-width="2"/>
+  <g font-family="Poppins, Inter, Arial, sans-serif" font-weight="700" transform="translate(20,52)">
+    <text x="0" y="0" font-size="42" fill="url(#gold)">P</text>
+    <text x="40" y="0" font-size="28" fill="#ffffff">One</text>
+    <text x="110" y="0" font-size="16" fill="#b7c5e6">(Priority One)</text>
+  </g>
+</svg>
